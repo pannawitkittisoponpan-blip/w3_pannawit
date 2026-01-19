@@ -12,11 +12,11 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'Flutter Demo',
+      title: 'E-TECH',
       theme: ThemeData(
         colorScheme: ColorScheme.fromSeed(seedColor: Colors.blue),
       ),
-      home: const MyHomePage(title: 'Flutter Demo Home Page'),
+      home: const MyHomePage(title: 'Employee List'),
     );
   }
 }
@@ -61,15 +61,11 @@ class _MyHomePageState extends State<MyHomePage> {
                     margin: EdgeInsets.symmetric(horizontal: 10, vertical: 5),
                     shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(10)),
                     child: Padding(
-                      padding: EdgeInsets.all(12.0),
+                      padding: EdgeInsets.all(12),
                       child: Row(
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
-                          ClipRRect(
-                            borderRadius: BorderRadius.circular(8),
-                            child: Image.network(user.avatar, width: 70, height: 70, fit: BoxFit.cover,
-                            ),
-                          ),
+                          Image.network(user.avatar, width: 70, height: 70, fit: BoxFit.cover,),
                           SizedBox(width: 15),
                           Expanded(
                             child: Column(
